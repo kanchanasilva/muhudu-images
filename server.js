@@ -56,7 +56,7 @@ app.post('/api/convert', async (req, res) => {
     if (!fs.existsSync(targetDir)) fs.mkdirSync(targetDir);
 
     // Check if watermark exists
-    const hasWatermark = false; //fs.existsSync(WATERMARK_PATH);
+    const hasWatermark = fs.existsSync(WATERMARK_PATH);
 
     const jsonOutput = await Promise.all(selectedImages.map(async (item, i) => {
         const idx = String(i + 1).padStart(2, '0');
