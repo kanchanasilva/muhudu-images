@@ -1,0 +1,26 @@
+[
+  {
+    "image": "snapper-point/00000-snapper-point-01.webp",
+    "order": 1,
+    "description": "Snapper Point",
+    "time": "2026-11"
+  },
+  {
+    "image": "snapper-point/00000-snapper-point-02.webp",
+    "order": 2,
+    "description": "Snapper Point",
+    "time": "2026-11"
+  },
+  {
+    "image": "snapper-point/00000-snapper-point-03.webp",
+    "order": 3,
+    "description": "Snapper Point",
+    "time": "2026-11"
+  },
+  {
+    "image": "snapper-point/00000-snapper-point-04.webp",
+    "order": 4,
+    "description": "Snapper Point",
+    "time": "2026-11"
+  }
+]
