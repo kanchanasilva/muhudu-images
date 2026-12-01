@@ -1,0 +1,32 @@
+[
+  {
+    "image": "shanthas-ridge/00000-shanthas-ridge-01.webp",
+    "order": 1,
+    "description": "Shantha's Ridge",
+    "time": ""
+  },
+  {
+    "image": "shanthas-ridge/00000-shanthas-ridge-02.webp",
+    "order": 2,
+    "description": "Shantha's Ridge",
+    "time": "2026-12"
+  },
+  {
+    "image": "shanthas-ridge/00000-shanthas-ridge-03.webp",
+    "order": 3,
+    "description": "Shantha's Ridge",
+    "time": "2026-12"
+  },
+  {
+    "image": "shanthas-ridge/00000-shanthas-ridge-04.webp",
+    "order": 4,
+    "description": "Shantha's Ridge",
+    "time": "2026-12"
+  },
+  {
+    "image": "shanthas-ridge/00000-shanthas-ridge-05.webp",
+    "order": 5,
+    "description": "Shantha's Ridge",
+    "time": "2026-12"
+  }
+]
