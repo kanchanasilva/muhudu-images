@@ -1,0 +1,26 @@
+[
+  {
+    "image": "muthiyan-gala/00000-muthiyan-gala-01.webp",
+    "order": 1,
+    "description": "Muthiyan Gala",
+    "time": "2026-12"
+  },
+  {
+    "image": "muthiyan-gala/00000-muthiyan-gala-02.webp",
+    "order": 2,
+    "description": "Muthiyan Gala",
+    "time": "2026-12"
+  },
+  {
+    "image": "muthiyan-gala/00000-muthiyan-gala-03.webp",
+    "order": 3,
+    "description": "Muthiyan Gala",
+    "time": "2026-12"
+  },
+  {
+    "image": "muthiyan-gala/00000-muthiyan-gala-04.webp",
+    "order": 4,
+    "description": "Muthiyan Gala",
+    "time": "2026-12"
+  }
+]
