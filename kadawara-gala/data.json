@@ -1,0 +1,26 @@
+[
+  {
+    "image": "kadawara-gala/00000-kadawara-gala-01.webp",
+    "order": 1,
+    "description": "Kadawara Gala",
+    "time": "2026-12"
+  },
+  {
+    "image": "kadawara-gala/00000-kadawara-gala-02.webp",
+    "order": 2,
+    "description": "Kadawara Gala",
+    "time": "2026-12"
+  },
+  {
+    "image": "kadawara-gala/00000-kadawara-gala-03.webp",
+    "order": 3,
+    "description": "Kadawara Gala",
+    "time": "2026-12"
+  },
+  {
+    "image": "kadawara-gala/00000-kadawara-gala-04.webp",
+    "order": 4,
+    "description": "Kadawara Gala",
+    "time": "2026-12"
+  }
+]
