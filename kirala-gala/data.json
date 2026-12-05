@@ -1,14 +1,32 @@
 [
   {
-    "image": "kirala-gala/00000-kirala-gala-01.JPG",
+    "image": "kirala-gala/00000-kirala-gala-01.webp",
     "order": 1,
-    "description": "",
-    "time": "2026-03"
+    "description": "Kirala Gala",
+    "time": "2026-12"
   },
   {
-    "image": "kirala-gala/00000-kirala-gala-02.JPG",
+    "image": "kirala-gala/00000-kirala-gala-02.webp",
     "order": 2,
-    "description": "",
-    "time": "2026-03"
+    "description": "Kirala Gala",
+    "time": "2026-12"
+  },
+  {
+    "image": "kirala-gala/00000-kirala-gala-03.webp",
+    "order": 3,
+    "description": "Kirala Gala",
+    "time": "2026-12"
+  },
+  {
+    "image": "kirala-gala/00000-kirala-gala-04.webp",
+    "order": 4,
+    "description": "Kirala Gala",
+    "time": "2026-12"
+  },
+  {
+    "image": "kirala-gala/00000-kirala-gala-05.webp",
+    "order": 5,
+    "description": "Kirala Gala",
+    "time": "2026-12"
   }
 ]
