@@ -1,0 +1,38 @@
+[
+  {
+    "image": "cargo/00000-cargo-01.webp",
+    "order": 1,
+    "description": "Pêcheur Breton",
+    "time": "2026-12"
+  },
+  {
+    "image": "cargo/00000-cargo-02.webp",
+    "order": 2,
+    "description": "Pêcheur Breton",
+    "time": "2026-12"
+  },
+  {
+    "image": "cargo/00000-cargo-03.webp",
+    "order": 3,
+    "description": "Pêcheur Breton",
+    "time": "2026-12"
+  },
+  {
+    "image": "cargo/00000-cargo-04.webp",
+    "order": 4,
+    "description": "Pêcheur Breton - Propeller",
+    "time": "2026-12"
+  },
+  {
+    "image": "cargo/00000-cargo-05.webp",
+    "order": 5,
+    "description": "Pêcheur Breton",
+    "time": "2026-12"
+  },
+  {
+    "image": "cargo/00000-cargo-06.webp",
+    "order": 6,
+    "description": "Pêcheur Breton",
+    "time": "2026-12"
+  }
+]
