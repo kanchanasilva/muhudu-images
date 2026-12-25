@@ -1,0 +1,62 @@
+[
+  {
+    "image": "lotus-barge/00000-lotus-barge-01.webp",
+    "order": 1,
+    "description": "Lotus Barge",
+    "time": "2026-12"
+  },
+  {
+    "image": "lotus-barge/00000-lotus-barge-02.webp",
+    "order": 2,
+    "description": "Lotus Barge",
+    "time": "2026-12"
+  },
+  {
+    "image": "lotus-barge/00000-lotus-barge-03.webp",
+    "order": 3,
+    "description": "Lotus Barge",
+    "time": "2026-12"
+  },
+  {
+    "image": "lotus-barge/00000-lotus-barge-04.webp",
+    "order": 4,
+    "description": "Lotus Barge",
+    "time": "2026-12"
+  },
+  {
+    "image": "lotus-barge/00000-lotus-barge-05.webp",
+    "order": 5,
+    "description": "Lotus Barge",
+    "time": "2026-12"
+  },
+  {
+    "image": "lotus-barge/00000-lotus-barge-06.webp",
+    "order": 6,
+    "description": "Lotus Barge",
+    "time": "2026-12"
+  },
+  {
+    "image": "lotus-barge/00000-lotus-barge-07.webp",
+    "order": 7,
+    "description": "Lotus Barge",
+    "time": "2026-12"
+  },
+  {
+    "image": "lotus-barge/00000-lotus-barge-08.webp",
+    "order": 8,
+    "description": "Lotus Barge - Anchor",
+    "time": "2026-12"
+  },
+  {
+    "image": "lotus-barge/00000-lotus-barge-09.webp",
+    "order": 9,
+    "description": "Lotus Barge",
+    "time": "2026-12"
+  },
+  {
+    "image": "lotus-barge/00000-lotus-barge-10.webp",
+    "order": 10,
+    "description": "Lotus Barge",
+    "time": "2026-12"
+  }
+]
